@@ -21,36 +21,3 @@ root.render(
 //     </>
 //   )
 // }
-
-function MyChildComponent(){
-  return (
-    <p>this text is from child</p>
-  )
-
-
-  
-
- function ListItem(){
-  return (
-    <>
-      <FruitList />
-      <Apple />
-      <Banana />
-      <Orange />
-    </>
-  )
-}
-
-function Apple(){
-  return( <li>apple</li>) 
-}
-
-function Orange(){
-  return (<li> orange</li>)
-}
-
-function Banana(){
-  return (<li>banana</li>)
-}
-
-}
